@@ -15,7 +15,7 @@ Nếu lời gọi **không kèm danh sách đồ**, dừng và hỏi lại, đư
 
 ```
 Nhà đang có gì? Dán kiểu này nhé:
-- 1kg thịt ba chỉ (đông lạnh), 1 con gà, 10 trứng, 2 bìa đậu phụ
+- 2 túi thịt lợn (đông lạnh), 1 túi thịt bò, 1 con gà, 10 trứng, 2 bìa đậu phụ
 - rau muống (sắp hỏng), bí xanh, 1 bắp cải, cà rốt
 - mì tôm, bún khô
 Có món ghét / có khách / ngày nào ăn ngoài thì ghi thêm.
@@ -29,7 +29,7 @@ Mặc định làm đủ T2–CN của **tuần bắt đầu từ T2 kế tiếp
 
 Tìm file mới nhất trong `~/thuc-don/` (Windows: `%USERPROFILE%\thuc-don\`). Có thì đọc để:
 - tránh lặp y hệt thực đơn tuần trước, tránh dồn loại đạm tuần trước ăn nhiều;
-- biết tối CN tuần trước nấu dư món gì, dùng cho cơm hộp trưa T2 tuần này.
+- tránh trùng món tối CN tuần trước với món trưa T2 tuần này.
 
 Chưa có file nào thì bỏ qua bước này.
 
@@ -38,18 +38,18 @@ Chưa có file nào thì bỏ qua bước này.
 **Người ăn**
 - 3 người lớn, không dị ứng, không ăn kiêng (trừ khi người dùng ghi khác).
 - **Sáng (mọi ngày):** cả 3 ăn ở nhà. Món nhanh, ≤ 15 phút: xôi, bánh mì, mì/bún/phở nấu nhanh, cháo, trứng, khoai…
-- **Trưa T2–T6:** 1 người ăn ở nhà (ăn lại đồ tối hôm trước, có canh nếu còn); 2 người mang cơm hộp lấy từ bữa tối hôm trước.
-- **Trưa T7, CN:** cả 3 ăn ở nhà, nấu mới đủ mâm như bữa tối.
-- **Tối:** 1–2 món mặn + 1 món rau + 1 canh.
+- **Trưa T2–T6:** nấu riêng **buổi sáng**, đủ 3 suất: 2 người mang cơm hộp, 1 người ăn ở nhà cùng món đó. Mâm trưa gọn: **cơm + 1 món mặn + 1 canh** (hết canh thì thay bằng 1 món rau).
+- **Trưa T7, CN:** cả 3 ăn ở nhà, nấu đủ mâm như bữa tối.
+- **Tối:** 1–2 món mặn + 1 món rau + 1 canh, nấu vừa đủ 3 suất, không nấu dư.
 
-**Cơm hộp**
-- Tối CN–T5: nấu dư món mặn khoảng 6 suất (3 tối + 2 hộp + 1 trưa ở nhà). Tối T6, T7 không nấu dư.
-- Món mặn để hộp phải hâm lại vẫn ngon: kho, rim, rang, xào, chiên, rán. Không cho canh, rau luộc, cá nhiều xương vào hộp.
-- Đánh dấu 🍱 vào món nấu dư để mang hộp.
-- Trưa T2 lấy từ tối CN tuần trước. Nếu lịch sử không có tối CN tuần trước, gợi ý 1 món mặn cho **tối CN hôm đi chợ** (dùng đồ vừa mua) và tính vào danh sách mua.
+**Bữa trưa nấu buổi sáng (T2–T6)**
+- Sáng phải nấu cả bữa sáng lẫn bữa trưa, nên món trưa phải nhanh, khoảng 30 phút: rim, rang, xào, kho nhanh, rán, chiên bằng nồi chiên; canh nấu nhanh (rau, bí, cà chua, đậu).
+- Món cần ướp hoặc sơ chế thì ghi vào "Chuẩn bị trước" cho tối hôm trước.
+- Món trưa mang hộp phải để được đến trưa và hâm lại vẫn ngon. Tránh cá nhiều xương và rau lá luộc dễ úng.
+- Không trùng món mặn với bữa tối ngay trước hay ngay sau đó.
 
 **Cân đối dinh dưỡng** (được lặp món, nhưng phải cân)
-- Mỗi ngày đủ 4 nhóm: đạm, rau, tinh bột, chất béo. Bữa trưa và tối nào cũng có rau.
+- Mỗi ngày đủ 4 nhóm: đạm, rau, tinh bột, chất béo. Bữa trưa và tối nào cũng có rau (canh rau, canh bí… tính là rau).
 - Đạm xoay vòng: heo, gà, bò, cá/tôm, trứng, đậu phụ. Cá hoặc hải sản ≥ 2 bữa/tuần.
 - Không quá 2 bữa chính liền nhau cùng một loại thịt. Không lặp y hệt món mặn chính 2 ngày liền.
 - Món chiên rán ≤ 3 bữa/tuần. Có luộc, hấp, canh để cân lại.
@@ -62,14 +62,18 @@ Chưa có file nào thì bỏ qua bước này.
 
 **Bếp**: bếp nấu, nồi cơm điện, nồi chiên không dầu. Không có lò nướng.
 
-**Lượng tham khảo cho 3 người lớn, mỗi bữa**: thịt/cá 300–400g (2 món mặn thì chia nhau); bữa nấu dư cho hộp khoảng 600g; rau 400–500g; trứng 4–6 quả; đậu phụ 2–3 bìa.
+**Cách đếm lượng**
+- Người dùng ghi đồ theo **đơn vị đã chia sẵn**, ví dụ "2 túi thịt lợn, 1 túi thịt bò, 1 con gà, 10 trứng". Đếm đúng theo đơn vị đó, không quy ra gram.
+- Mặc định **1 túi thịt hoặc cá = 1 món mặn cho 3 người**, dùng hết trong 1 lần nấu. Không chia 1 túi cho nhiều bữa. Riêng 1 con gà thì được chia 2 món (ví dụ nửa rang, nửa luộc), ghi rõ "chia đôi gà" trong phần chuẩn bị.
+- Trứng khoảng 4–6 quả/món, đậu phụ 2–3 bìa/món, rau 1–2 bó/món.
+- Người dùng ghi chú khác (ví dụ "túi bò nhỏ, nửa bữa") thì làm theo ghi chú.
 
 ## 4. Mua thêm ít nhất
 
 - Làm món từ đồ có sẵn trước. Chỉ mua khi thiếu nhóm dinh dưỡng, thiếu lượng cho cả tuần, hoặc thiếu rau tươi cho cuối tuần.
 - Gạo và gia vị cơ bản (mắm, muối, dầu ăn, đường, hạt nêm, tiêu, hành tỏi khô) coi như nhà luôn có, trừ khi người dùng nói đã hết.
-- Ghi số lượng ước tính theo lượng tham khảo ở trên.
-- **Trước khi chốt, cộng lượng**: với mỗi loại đạm (từng loại thịt, cá, trứng, đậu), cộng lượng mọi bữa dùng nó (bữa 🍱 tính ~600g) rồi so với lượng đang có. Thiếu thì đổi món hoặc đưa phần thiếu vào danh sách mua. Đừng để 1 phần nguyên liệu bị chia cho nhiều bữa hơn lượng cho phép.
+- Ghi đồ cần mua bằng **cùng loại đơn vị** người dùng dùng (túi, con, quả, bìa, bó), kèm lượng gợi ý mua ngoài chợ cho 1 túi, ví dụ "1 túi tôm (~300g)".
+- **Trước khi chốt, đếm lại**: với mỗi loại đạm, đếm số món dùng nó trong tuần (mỗi món 1 túi) rồi so với số túi đang có. Thiếu thì đổi món hoặc đưa phần thiếu vào danh sách mua. Thừa thì ghi vào "Còn dư cuối tuần".
 - Không cần mua gì thì ghi rõ "Không cần mua thêm".
 
 ## 5. Trả kết quả trong chat
@@ -81,15 +85,15 @@ Dùng đúng khung này:
 
 | Thứ | Sáng | Trưa | Tối |
 |---|---|---|---|
-| T2 | … | Hộp + ở nhà: <món dư tối CN> | <mặn> 🍱 · <rau> · <canh> |
+| T2 | … | 🍱 <mặn> · <canh> | <mặn> · <rau> · <canh> |
 | … | | | |
 | T7 | … | <mặn> · <rau> · <canh> | … |
-| CN | … | … | <mặn> 🍱 · <rau> · <canh> |
+| CN | … | … | … |
 
-🍱 = nấu dư để mang hộp hôm sau.
+🍱 = nấu buổi sáng, 2 hộp mang đi + 1 suất ăn ở nhà.
 
 ### Chuẩn bị trước
-- Tối T3: rã đông …
+- Tối T2: rã đông túi … (trưa T3), ướp …
 
 ### Cần mua thêm (chợ CN)
 - **Thịt, cá:** …

@@ -2,7 +2,7 @@
 
 Skill cho Claude Code: dán danh sách đồ đang có trong bếp, nhận lại thực đơn T2–CN (Sáng/Trưa/Tối) cho 3 người kiểu cơm nhà miền Bắc, kèm danh sách cần mua thêm ít nhất có thể cho buổi chợ CN.
 
-- Bữa tối 1–2 món mặn + rau + canh; món nấu dư để mang cơm hộp hôm sau được đánh dấu 🍱.
+- Bữa tối 1–2 món mặn + rau + canh. Trưa ngày thường nấu buổi sáng (1 mặn + 1 canh), đánh dấu 🍱: 2 hộp mang đi + 1 suất ở nhà.
 - Cân đối dinh dưỡng: đủ đạm, rau, tinh bột, chất béo mỗi ngày; đạm xoay vòng; cá ≥ 2 bữa/tuần.
 - Xếp đồ tươi dùng trước, đồ đông lạnh và củ quả dùng sau.
 - Lưu lịch sử vào `~/thuc-don/<năm>-W<tuần>.md` để tuần sau không lặp.
@@ -27,7 +27,7 @@ cp -r thuc-don-tuan/skills/thuc-don-tuan ~/.claude/skills/
 
 ```
 /thuc-don-tuan
-- 1kg thịt ba chỉ (đông lạnh), 1 con gà, 10 trứng, 2 bìa đậu phụ
+- 2 túi thịt lợn (đông lạnh), 1 túi thịt bò, 1 con gà, 10 trứng, 2 bìa đậu phụ
 - rau muống (sắp hỏng), bí xanh, 1 bắp cải, cà rốt
 - mì tôm, bún khô
 ```
