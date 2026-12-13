@@ -1,6 +1,6 @@
 {
-  "name": "thuc-don-tuan",
+  "name": "thucdontuan",
   "description": "Lập thực đơn tuần T2–CN (Sáng/Trưa/Tối) cho 3 người từ đồ có sẵn trong bếp, gợi ý mua thêm ít nhất.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": { "name": "ShinjiLucifer" }
 }

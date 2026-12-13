@@ -1,6 +1,6 @@
 ---
-name: thuc-don-tuan
-description: Lập thực đơn tuần T2–CN (Sáng/Trưa/Tối) cho 3 người, kiểu cơm nhà miền Bắc, dựa trên đồ đang có trong bếp và gợi ý mua thêm ít nhất có thể. Dùng khi người dùng gọi /thuc-don-tuan, nhờ lên thực đơn tuần, hỏi "tuần này ăn gì", hoặc dán danh sách đồ trong bếp và nhờ nghĩ món.
+name: thucdontuan
+description: Lập thực đơn tuần T2–CN (Sáng/Trưa/Tối) cho 3 người, kiểu cơm nhà miền Bắc, dựa trên đồ đang có trong bếp và gợi ý mua thêm ít nhất có thể. Dùng khi người dùng gọi /thucdontuan, nhờ lên thực đơn tuần, hỏi "tuần này ăn gì", hoặc dán danh sách đồ trong bếp và nhờ nghĩ món.
 ---
 
 # Thực đơn tuần
